@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Sketch Generator</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 AI Sketch Generator</h1>
+    <form action="/generate" method="POST" enctype="multipart/form-data">
+      <label><b>Option 1:</b> Enter suspect description</label><br>
+      <textarea name="description" rows="3" cols="50" placeholder="Describe the suspect..."></textarea>
+      <br><br>
+      <label><b>Option 2:</b> Or upload an existing sketch</label><br>
+      <input type="file" name="sketch_upload" accept="image/*">
+      <br><br>
+      <button type="submit">🔍 Generate / Match</button>
+    </form>
+  </div>
+</body>
+</html>

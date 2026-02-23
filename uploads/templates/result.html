@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sketch Result</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎯 Investigation Result</h1>
+    <p><b>Suspect Description:</b> {{ text }}</p>
+    <div class="images">
+      <div>
+        <h3>🖌️ Generated Sketch</h3>
+        <img src="/uploads/{{ sketch }}" width="250">
+      </div>
+      {% if match %}
+      <div>
+        <h3>🧠 Closest Match</h3>
+        <img src="/database/{{ match }}" alt="Matched Image" width="250">
+        <p><b>Match Found:</b> {{ match }}</p>
+      </div>
+      {% else %}
+      <div>
+        <h3>No Match Found</h3>
+      </div>
+      {% endif %}
+    </div>
+    <br>
+    <a href="/">🔙 Generate Another</a>
+  </div>
+</body>
+</html>
